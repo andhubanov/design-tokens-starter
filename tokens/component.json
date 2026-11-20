@@ -1,0 +1,43 @@
+{
+  "button": {
+    "radius": { "$type": "dimension", "$value": "{radius.md}" },
+    "height": { "$type": "dimension", "sm": { "$value": "32px" }, "md": { "$value": "40px" }, "lg": { "$value": "48px" } },
+    "paddingX": { "$type": "dimension", "$value": "{space.4}" },
+    "fontWeight": { "$type": "fontWeight", "$value": "{font.weight.semibold}" },
+    "primary": {
+      "$type": "color",
+      "bg": { "$value": "{color.accent.default}" },
+      "bgHover": { "$value": "{color.accent.hover}" },
+      "text": { "$value": "{color.text.onAccent}" }
+    },
+    "secondary": {
+      "$type": "color",
+      "bg": { "$value": "{color.bg.muted}" },
+      "bgHover": { "$value": "{color.border.default}" },
+      "text": { "$value": "{color.text.primary}" }
+    }
+  },
+  "input": {
+    "radius": { "$type": "dimension", "$value": "{radius.md}" },
+    "height": { "$type": "dimension", "$value": "40px" },
+    "paddingX": { "$type": "dimension", "$value": "{space.3}" },
+    "bg": { "$type": "color", "$value": "{color.surface.default}" },
+    "border": { "$type": "color", "$value": "{color.border.strong}" },
+    "borderFocus": { "$type": "color", "$value": "{color.border.focus}" },
+    "text": { "$type": "color", "$value": "{color.text.primary}" },
+    "placeholder": { "$type": "color", "$value": "{color.text.muted}" }
+  },
+  "card": {
+    "radius": { "$type": "dimension", "$value": "{radius.lg}" },
+    "padding": { "$type": "dimension", "$value": "{space.6}" },
+    "bg": { "$type": "color", "$value": "{color.surface.raised}" },
+    "border": { "$type": "color", "$value": "{color.border.default}" },
+    "shadow": { "$type": "shadow", "$value": "{shadow.sm}" }
+  },
+  "badge": {
+    "radius": { "$type": "dimension", "$value": "{radius.full}" },
+    "paddingX": { "$type": "dimension", "$value": "{space.2}" },
+    "fontSize": { "$type": "dimension", "$value": "{font.size.xs}" },
+    "fontWeight": { "$type": "fontWeight", "$value": "{font.weight.medium}" }
+  }
+}

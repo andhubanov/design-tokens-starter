@@ -1,0 +1,12 @@
+{
+  "name": "design-tokens-starter",
+  "version": "1.0.0",
+  "description": "Design tokens for startups: one brand colour in, light and dark themes out. CSS variables, Tailwind preset, Figma variables.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "brand": "node scripts/brand.mjs",
+    "check": "node scripts/contrast.mjs"
+  }
+}
