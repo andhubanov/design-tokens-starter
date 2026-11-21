@@ -1,0 +1,21 @@
+name: check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  tokens:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Build tokens
+        run: npm run build
+      - name: Build output is up to date
+        run: git diff --exit-code -- build/ || (echo "build/ is out of date. Run npm run build and commit." && exit 1)
+      - name: Contrast check (WCAG AA, light and dark)
+        run: npm run check

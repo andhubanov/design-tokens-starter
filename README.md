@@ -1,5 +1,7 @@
 # design-tokens-starter
 
+[![check](https://github.com/andhubanov/design-tokens-starter/actions/workflows/check.yml/badge.svg)](https://github.com/andhubanov/design-tokens-starter/actions/workflows/check.yml)
+
 ![design-tokens-starter: one brand colour in, light and dark themes out](assets/cover.png)
 
 Design tokens for startups. Pick one brand colour and get a full palette, light and dark themes, type, spacing, radii and shadows, ready as CSS variables, a Tailwind preset and Figma variables. Every text colour pair is checked against WCAG AA.
