@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- mark `build/` as generated so GitHub collapses it in diffs
+- add `.editorconfig`
+
 ## v1.0.0 · 2026-11-21
 
 - tokens in three levels: primitive, semantic (light and dark), component
