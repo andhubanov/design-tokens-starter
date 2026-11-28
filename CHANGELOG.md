@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- demo: theme switcher (both, light, dark)
 - mark `build/` as generated so GitHub collapses it in diffs
 - add `.editorconfig`
 

@@ -49,11 +49,30 @@
   .b-danger { background: var(--color-danger-subtle); color: var(--color-danger-text); }
   .swatches { display: grid; grid-template-columns: repeat(11, 1fr); gap: var(--space-1); }
   .swatches div { aspect-ratio: 1; border-radius: var(--radius-sm); }
+  .toolbar {
+    position: fixed; top: var(--space-4); right: var(--space-4); z-index: 1; display: flex; gap: var(--space-1);
+    padding: var(--space-1); border-radius: var(--radius-md); background: var(--color-neutral-900); box-shadow: var(--shadow-md);
+  }
+  .toolbar button {
+    font: inherit; font-size: var(--font-size-xs); font-weight: var(--font-weight-medium); color: var(--color-neutral-300);
+    background: transparent; border: 0; border-radius: var(--radius-sm); padding: var(--space-1) var(--space-3); cursor: pointer;
+  }
+  .toolbar button[aria-pressed="true"] { background: var(--color-neutral-700); color: var(--color-white); }
+  .toolbar button:focus-visible { outline: 2px solid var(--color-brand-400); outline-offset: 1px; }
+  .themes[data-view="light"] .theme[data-theme="dark"],
+  .themes[data-view="dark"] .theme[data-theme="light"] { display: none; }
+  .themes[data-view="light"], .themes[data-view="dark"] { grid-template-columns: 1fr; }
+  .themes[data-view="light"] .theme, .themes[data-view="dark"] .theme { max-width: 720px; width: 100%; margin: 0 auto; }
   @media (max-width: 800px) { .themes { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
-<div class="themes">
+<div class="toolbar" role="group" aria-label="Theme">
+  <button type="button" data-view="both" aria-pressed="true">Both</button>
+  <button type="button" data-view="light" aria-pressed="false">Light</button>
+  <button type="button" data-view="dark" aria-pressed="false">Dark</button>
+</div>
+<div class="themes" data-view="both">
   <section class="theme" data-theme="light"></section>
   <section class="theme" data-theme="dark"></section>
 </div>
@@ -88,6 +107,15 @@
   document.querySelectorAll('.theme').forEach((el) => {
     el.appendChild(tpl.content.cloneNode(true));
     el.querySelector('.label').textContent = el.dataset.theme + ' theme';
+  });
+  // Theme switcher: "both" shows light and dark side by side; "light" or "dark" shows one.
+  // In your own app, set data-theme on <html> instead.
+  const themes = document.querySelector('.themes');
+  document.querySelectorAll('.toolbar button').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      themes.dataset.view = btn.dataset.view;
+      document.querySelectorAll('.toolbar button').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+    });
   });
 </script>
 </body>
