@@ -44,6 +44,31 @@ Then `bg-bg`, `text-text-primary`, `bg-accent`, `p-4`, `rounded-md` all come fro
 
 **Dark theme:** follows the system by default. Force it with `<html data-theme="dark">` or `data-theme="light"`.
 
+**Theme toggle that remembers the choice:**
+
+```html
+<!-- in <head>, before the stylesheet, so the page never flashes the wrong theme -->
+<script>
+  try {
+    const saved = localStorage.getItem('theme');
+    if (saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved;
+  } catch {}
+</script>
+```
+
+```js
+// theme: 'light' | 'dark' | 'system'
+function setTheme(theme) {
+  const root = document.documentElement;
+  if (theme === 'system') delete root.dataset.theme;
+  else root.dataset.theme = theme;
+  try {
+    if (theme === 'system') localStorage.removeItem('theme');
+    else localStorage.setItem('theme', theme);
+  } catch {}
+}
+```
+
 ## Change the brand colour
 
 Requires Node 18+. No dependencies.
