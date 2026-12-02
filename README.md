@@ -93,6 +93,8 @@ Open `examples/demo.html` to see the result in both themes.
 | shadow, motion | `--shadow-md`, `--duration-fast` |
 | components | `--button-*`, `--input-*`, `--card-*`, `--badge-*` |
 
+Full list with light and dark values: [build/tokens.md](build/tokens.md).
+
 Source files live in `tokens/` in the [W3C Design Tokens](https://www.designtokens.org/) format, so they also work with Tokens Studio. Edit those, never `build/`.
 
 About the font: SF Pro is licensed by Apple for Apple platforms only, so it is not bundled. The stack uses the system font on Apple devices and falls back to Inter.

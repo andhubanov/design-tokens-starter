@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- `build/tokens.md`: generated reference of every token with light and dark values
 - README: theme toggle snippet that remembers the choice
 - demo: theme switcher (both, light, dark)
 - mark `build/` as generated so GitHub collapses it in diffs
