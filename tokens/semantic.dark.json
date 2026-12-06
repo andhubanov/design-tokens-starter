@@ -44,6 +44,7 @@
       "default": { "$value": "{color.red.400}" },
       "subtle": { "$value": "{color.red.950}" },
       "text": { "$value": "{color.red.400}" }
-    }
+    },
+    "overlay": { "$value": "{color.alpha.black-64}" }
   }
 }

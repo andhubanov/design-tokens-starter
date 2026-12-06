@@ -39,5 +39,33 @@
     "paddingX": { "$type": "dimension", "$value": "{space.2}" },
     "fontSize": { "$type": "dimension", "$value": "{font.size.xs}" },
     "fontWeight": { "$type": "fontWeight", "$value": "{font.weight.medium}" }
+  },
+  "tooltip": {
+    "radius": { "$type": "dimension", "$value": "{radius.sm}" },
+    "paddingX": { "$type": "dimension", "$value": "{space.2}" },
+    "paddingY": { "$type": "dimension", "$value": "{space.1}" },
+    "fontSize": { "$type": "dimension", "$value": "{font.size.xs}" },
+    "bg": { "$type": "color", "$value": "{color.bg.inverse}" },
+    "text": { "$type": "color", "$value": "{color.text.inverse}" }
+  },
+  "toast": {
+    "radius": { "$type": "dimension", "$value": "{radius.md}" },
+    "padding": { "$type": "dimension", "$value": "{space.4}" },
+    "gap": { "$type": "dimension", "$value": "{space.3}" },
+    "shadow": { "$type": "shadow", "$value": "{shadow.lg}" },
+    "bg": { "$type": "color", "$value": "{color.bg.inverse}" },
+    "text": { "$type": "color", "$value": "{color.text.inverse}" },
+    "success": { "$type": "color", "$value": "{color.success.default}" },
+    "danger": { "$type": "color", "$value": "{color.danger.default}" }
+  },
+  "modal": {
+    "radius": { "$type": "dimension", "$value": "{radius.xl}" },
+    "padding": { "$type": "dimension", "$value": "{space.8}" },
+    "gap": { "$type": "dimension", "$value": "{space.4}" },
+    "width": { "$type": "dimension", "$value": "480px" },
+    "shadow": { "$type": "shadow", "$value": "{shadow.lg}" },
+    "bg": { "$type": "color", "$value": "{color.surface.default}" },
+    "border": { "$type": "color", "$value": "{color.border.default}" },
+    "overlay": { "$type": "color", "$value": "{color.overlay}" }
   }
 }

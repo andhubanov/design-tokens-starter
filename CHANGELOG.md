@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- component tokens for tooltip, toast and modal; `color.overlay` for backdrops (48% black light, 64% dark)
+- contrast check covers inverse text on inverse background (tooltips, toasts)
+- demo: tooltip, toasts and a modal on its overlay, in both themes
 - **CLI**: `npx github:andhubanov/design-tokens-starter "#HEX"` writes tokens for any brand colour into your project, with a contrast check and an overwrite guard
 - scripts split into reusable modules (`scale`, `outputs`, `a11y`); build output unchanged
 - CI: smoke test for the CLI

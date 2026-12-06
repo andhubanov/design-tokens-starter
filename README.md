@@ -20,7 +20,7 @@ This writes `design-tokens/` with `tokens.css`, `tailwind.preset.cjs`, `tokens.j
 
 ## What's inside
 
-- **3 levels of tokens**: primitive (raw values), semantic (roles like `text/primary`, `accent/default`), component (button, input, card, badge)
+- **3 levels of tokens**: primitive (raw values), semantic (roles like `text/primary`, `accent/default`), component (button, input, card, badge, tooltip, toast, modal)
 - **light and dark themes**, switched by the system setting or `data-theme`
 - **brand scale generator**: one hex in, eleven steps out (50–950)
 - **contrast check** for every key text and background pair, in both themes
@@ -96,12 +96,12 @@ Open `examples/demo.html` to see the result in both themes.
 | Group | Examples |
 | --- | --- |
 | colour, primitive | `--color-brand-600`, `--color-neutral-200` |
-| colour, semantic | `--color-bg-default`, `--color-text-secondary`, `--color-accent-hover`, `--color-danger-subtle` |
+| colour, semantic | `--color-bg-default`, `--color-text-secondary`, `--color-accent-hover`, `--color-danger-subtle`, `--color-overlay` |
 | type | `--font-family-sans` (SF Pro Text on Apple devices, Inter elsewhere), `--font-size-md`, `--font-weight-semibold` |
 | space | `--space-1` … `--space-20` (4px steps) |
 | radius | `--radius-sm` … `--radius-full` |
 | shadow, motion | `--shadow-md`, `--duration-fast` |
-| components | `--button-*`, `--input-*`, `--card-*`, `--badge-*` |
+| components | `--button-*`, `--input-*`, `--card-*`, `--badge-*`, `--tooltip-*`, `--toast-*`, `--modal-*` |
 
 Full list with light and dark values: [build/tokens.md](build/tokens.md).
 

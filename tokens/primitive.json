@@ -8,6 +8,16 @@
       "$type": "color",
       "$value": "#000000"
     },
+    "alpha": {
+      "$type": "color",
+      "$description": "Black with transparency, for overlays and scrims",
+      "black-48": {
+        "$value": "#0000007A"
+      },
+      "black-64": {
+        "$value": "#000000A3"
+      }
+    },
     "neutral": {
       "50": {
         "$value": "#FAFAFA"

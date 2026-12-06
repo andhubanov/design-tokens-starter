@@ -4,6 +4,8 @@
   color-scheme: light;
   --color-white: #FFFFFF;
   --color-black: #000000;
+  --color-alpha-black-48: #0000007A;
+  --color-alpha-black-64: #000000A3;
   --color-neutral-50: #FAFAFA;
   --color-neutral-100: #F4F4F5;
   --color-neutral-200: #E4E4E7;
@@ -115,6 +117,7 @@
   --color-danger-default: var(--color-red-600);
   --color-danger-subtle: var(--color-red-50);
   --color-danger-text: var(--color-red-700);
+  --color-overlay: var(--color-alpha-black-48);
 }
 
 /* Component tokens reference semantic ones, so they are declared again on every
@@ -151,6 +154,28 @@
   --badge-padding-x: var(--space-2);
   --badge-font-size: var(--font-size-xs);
   --badge-font-weight: var(--font-weight-medium);
+  --tooltip-radius: var(--radius-sm);
+  --tooltip-padding-x: var(--space-2);
+  --tooltip-padding-y: var(--space-1);
+  --tooltip-font-size: var(--font-size-xs);
+  --tooltip-bg: var(--color-bg-inverse);
+  --tooltip-text: var(--color-text-inverse);
+  --toast-radius: var(--radius-md);
+  --toast-padding: var(--space-4);
+  --toast-gap: var(--space-3);
+  --toast-shadow: var(--shadow-lg);
+  --toast-bg: var(--color-bg-inverse);
+  --toast-text: var(--color-text-inverse);
+  --toast-success: var(--color-success-default);
+  --toast-danger: var(--color-danger-default);
+  --modal-radius: var(--radius-xl);
+  --modal-padding: var(--space-8);
+  --modal-gap: var(--space-4);
+  --modal-width: 480px;
+  --modal-shadow: var(--shadow-lg);
+  --modal-bg: var(--color-surface-default);
+  --modal-border: var(--color-border-default);
+  --modal-overlay: var(--color-overlay);
 }
 
 [data-theme="dark"] {
@@ -183,6 +208,7 @@
   --color-danger-default: var(--color-red-400);
   --color-danger-subtle: var(--color-red-950);
   --color-danger-text: var(--color-red-400);
+  --color-overlay: var(--color-alpha-black-64);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -216,5 +242,6 @@
     --color-danger-default: var(--color-red-400);
     --color-danger-subtle: var(--color-red-950);
     --color-danger-text: var(--color-red-400);
+    --color-overlay: var(--color-alpha-black-64);
   }
 }

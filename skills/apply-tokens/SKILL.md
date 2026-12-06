@@ -56,6 +56,7 @@ Work file by file through the components. Use semantic tokens in components, nev
 | text on brand buttons | `--color-text-on-accent` |
 | dividers, input borders | `--color-border-default`, `--color-border-strong` |
 | focus rings | `--color-border-focus` |
+| modal backdrop, scrims | `--color-overlay` |
 | success, warning, error | `--color-success-*`, `--color-warning-*`, `--color-danger-*` |
 | margins, paddings, gaps | `--space-*` (4px steps) |
 | corner radius | `--radius-*` |
@@ -64,7 +65,7 @@ Work file by file through the components. Use semantic tokens in components, nev
 Rules:
 
 - Round odd values to the nearest token (13px to 12px or 14px, 18px padding to 16px or 20px). List every rounding that changes the look visibly.
-- For buttons, inputs, cards and badges use the component tokens (`--button-*`, `--input-*`, `--card-*`, `--badge-*`).
+- For buttons, inputs, cards, badges, tooltips, toasts and modals use the component tokens (`--button-*`, `--input-*`, `--card-*`, `--badge-*`, `--tooltip-*`, `--toast-*`, `--modal-*`).
 - Do not touch third-party CSS, images or brand logos.
 - Keep each change small enough to review.
 

@@ -36,6 +36,7 @@ Every token with its CSS variable. Primitives are the same in both themes; seman
 | color.danger.default | `--color-danger-default` | `#DC2626` | `#F87171` |
 | color.danger.subtle | `--color-danger-subtle` | `#FEF2F2` | `#450A0A` |
 | color.danger.text | `--color-danger-text` | `#B91C1C` | `#F87171` |
+| color.overlay | `--color-overlay` | `#0000007A` | `#000000A3` |
 
 ## Components
 
@@ -70,6 +71,28 @@ Every token with its CSS variable. Primitives are the same in both themes; seman
 | badge.paddingX | `--badge-padding-x` | `8px` | `8px` |
 | badge.fontSize | `--badge-font-size` | `12px` | `12px` |
 | badge.fontWeight | `--badge-font-weight` | `500` | `500` |
+| tooltip.radius | `--tooltip-radius` | `6px` | `6px` |
+| tooltip.paddingX | `--tooltip-padding-x` | `8px` | `8px` |
+| tooltip.paddingY | `--tooltip-padding-y` | `4px` | `4px` |
+| tooltip.fontSize | `--tooltip-font-size` | `12px` | `12px` |
+| tooltip.bg | `--tooltip-bg` | `#18181B` | `#FAFAFA` |
+| tooltip.text | `--tooltip-text` | `#FFFFFF` | `#18181B` |
+| toast.radius | `--toast-radius` | `10px` | `10px` |
+| toast.padding | `--toast-padding` | `16px` | `16px` |
+| toast.gap | `--toast-gap` | `12px` | `12px` |
+| toast.shadow | `--toast-shadow` | `0 12px 32px rgba(0, 0, 0, 0.12)` | `0 12px 32px rgba(0, 0, 0, 0.12)` |
+| toast.bg | `--toast-bg` | `#18181B` | `#FAFAFA` |
+| toast.text | `--toast-text` | `#FFFFFF` | `#18181B` |
+| toast.success | `--toast-success` | `#16A34A` | `#4ADE80` |
+| toast.danger | `--toast-danger` | `#DC2626` | `#F87171` |
+| modal.radius | `--modal-radius` | `20px` | `20px` |
+| modal.padding | `--modal-padding` | `32px` | `32px` |
+| modal.gap | `--modal-gap` | `16px` | `16px` |
+| modal.width | `--modal-width` | `480px` | `480px` |
+| modal.shadow | `--modal-shadow` | `0 12px 32px rgba(0, 0, 0, 0.12)` | `0 12px 32px rgba(0, 0, 0, 0.12)` |
+| modal.bg | `--modal-bg` | `#FFFFFF` | `#18181B` |
+| modal.border | `--modal-border` | `#E4E4E7` | `#27272A` |
+| modal.overlay | `--modal-overlay` | `#0000007A` | `#000000A3` |
 
 ## Primitive colours
 
@@ -77,6 +100,8 @@ Every token with its CSS variable. Primitives are the same in both themes; seman
 | --- | --- | --- | --- |
 | color.white | `--color-white` | `#FFFFFF` | `#FFFFFF` |
 | color.black | `--color-black` | `#000000` | `#000000` |
+| color.alpha.black-48 | `--color-alpha-black-48` | `#0000007A` | `#0000007A` |
+| color.alpha.black-64 | `--color-alpha-black-64` | `#000000A3` | `#000000A3` |
 | color.neutral.50 | `--color-neutral-50` | `#FAFAFA` | `#FAFAFA` |
 | color.neutral.100 | `--color-neutral-100` | `#F4F4F5` | `#F4F4F5` |
 | color.neutral.200 | `--color-neutral-200` | `#E4E4E7` | `#E4E4E7` |

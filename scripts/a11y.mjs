@@ -17,6 +17,7 @@ export const pairs = [
   ['color.success.text', 'color.success.subtle', 4.5],
   ['color.warning.text', 'color.warning.subtle', 4.5],
   ['color.danger.text', 'color.danger.subtle', 4.5],
+  ['color.text.inverse', 'color.bg.inverse', 4.5],
   ['color.border.focus', 'color.bg.default', 3],
   ['color.border.strong', 'color.bg.default', 1.3],
 ];

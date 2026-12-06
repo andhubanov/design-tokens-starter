@@ -5,6 +5,10 @@ module.exports = {
       "colors": {
         "white": "var(--color-white)",
         "black": "var(--color-black)",
+        "alpha": {
+          "black-48": "var(--color-alpha-black-48)",
+          "black-64": "var(--color-alpha-black-64)"
+        },
         "neutral": {
           "50": "var(--color-neutral-50)",
           "100": "var(--color-neutral-100)",
@@ -95,7 +99,8 @@ module.exports = {
           "DEFAULT": "var(--color-danger-default)",
           "subtle": "var(--color-danger-subtle)",
           "text": "var(--color-danger-text)"
-        }
+        },
+        "overlay": "var(--color-overlay)"
       },
       "fontFamily": {
         "sans": "var(--font-family-sans)",
