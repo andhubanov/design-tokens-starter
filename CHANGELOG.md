@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- **CLI**: `npx github:andhubanov/design-tokens-starter "#HEX"` writes tokens for any brand colour into your project, with a contrast check and an overwrite guard
+- scripts split into reusable modules (`scale`, `outputs`, `a11y`); build output unchanged
+- CI: smoke test for the CLI
 - `build/tokens.md`: generated reference of every token with light and dark values
 - README: theme toggle snippet that remembers the choice
 - demo: theme switcher (both, light, dark)

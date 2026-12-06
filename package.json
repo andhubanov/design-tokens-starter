@@ -1,12 +1,43 @@
 {
   "name": "design-tokens-starter",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Design tokens for startups: one brand colour in, light and dark themes out. CSS variables, Tailwind preset, Figma variables.",
-  "type": "module",
+  "keywords": [
+    "design-tokens",
+    "design-system",
+    "css-variables",
+    "tailwind",
+    "dark-mode",
+    "wcag",
+    "figma"
+  ],
+  "homepage": "https://github.com/andhubanov/design-tokens-starter#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/andhubanov/design-tokens-starter.git"
+  },
   "license": "MIT",
+  "author": "Andrii Hubanov (https://hubanov.space)",
+  "type": "module",
+  "bin": {
+    "design-tokens-starter": "bin/cli.mjs"
+  },
+  "files": [
+    "bin",
+    "scripts",
+    "tokens",
+    "build",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
   "scripts": {
     "build": "node scripts/build.mjs",
     "brand": "node scripts/brand.mjs",
-    "check": "node scripts/contrast.mjs"
+    "check": "node scripts/contrast.mjs",
+    "generate": "node bin/cli.mjs"
   }
 }

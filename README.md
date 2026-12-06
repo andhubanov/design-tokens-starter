@@ -8,6 +8,16 @@ Design tokens for startups. Pick one brand colour and get a full palette, light 
 
 ![Demo page in light and dark themes](assets/preview.png)
 
+## Quick start
+
+Generate tokens for your brand colour straight into your project. Node 18+, no install, no dependencies:
+
+```bash
+npx github:andhubanov/design-tokens-starter "#FF5A1F"
+```
+
+This writes `design-tokens/` with `tokens.css`, `tailwind.preset.cjs`, `tokens.json` and `tokens.md`, and checks contrast for your colour in both themes. Options: `--out <dir>` to pick the folder, `--force` to overwrite, `--help` for the rest.
+
 ## What's inside
 
 - **3 levels of tokens**: primitive (raw values), semantic (roles like `text/primary`, `accent/default`), component (button, input, card, badge)

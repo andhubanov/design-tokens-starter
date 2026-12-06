@@ -19,12 +19,23 @@ export function flatten(obj, prefix = [], type, out = new Map()) {
 export const isRef = (v) => typeof v === 'string' && /^\{[^}]+\}$/.test(v);
 export const refPath = (v) => v.slice(1, -1);
 
-export function load() {
+// Raw DTCG JSON for every token file.
+export function readRaw() {
   return {
-    primitive: flatten(read('primitive')),
-    light: flatten(read('semantic.light')),
-    dark: flatten(read('semantic.dark')),
-    component: flatten(read('component')),
+    primitive: read('primitive'),
+    light: read('semantic.light'),
+    dark: read('semantic.dark'),
+    component: read('component'),
+  };
+}
+
+// Flattened token maps. Pass raw JSON (e.g. with a different brand) or read from tokens/.
+export function load(raw = readRaw()) {
+  return {
+    primitive: flatten(raw.primitive),
+    light: flatten(raw.light),
+    dark: flatten(raw.dark),
+    component: flatten(raw.component),
   };
 }
 

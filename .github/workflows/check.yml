@@ -19,3 +19,11 @@ jobs:
         run: git diff --exit-code -- build/ || (echo "build/ is out of date. Run npm run build and commit." && exit 1)
       - name: Contrast check (WCAG AA, light and dark)
         run: npm run check
+      - name: CLI generates tokens for a custom brand
+        run: |
+          node bin/cli.mjs "#FF5A1F" --out "$RUNNER_TEMP/tokens"
+          for f in tokens.css tokens.json tailwind.preset.cjs tokens.md; do test -s "$RUNNER_TEMP/tokens/$f"; done
+          grep -q -- "--color-brand-400: #FF5A1F" "$RUNNER_TEMP/tokens/tokens.css"
+          node -e "require(process.argv[1])" "$RUNNER_TEMP/tokens/tailwind.preset.cjs"
+          if node bin/cli.mjs "#FF5A1F" --out "$RUNNER_TEMP/tokens" 2>/dev/null; then echo "overwrite guard failed"; exit 1; fi
+          git diff --exit-code -- tokens/ build/
