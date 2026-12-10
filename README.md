@@ -86,7 +86,7 @@ Requires Node 18+. No dependencies.
 ```bash
 npm run brand -- "#FF5A1F"   # new brand scale
 npm run build                # regenerate build/
-npm run check                # contrast check, fails if a pair drops below AA
+npm run check                # structure lint + contrast check, fails on any problem
 ```
 
 Open `examples/demo.html` to see the result in both themes.

@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- `npm run check` also lints structure: light and dark themes have the same tokens, semantic tokens alias primitives, components alias semantic tokens or primitives
 - component tokens for tooltip, toast and modal; `color.overlay` for backdrops (48% black light, 64% dark)
 - contrast check covers inverse text on inverse background (tooltips, toasts)
 - demo: tooltip, toasts and a modal on its overlay, in both themes
