@@ -79,6 +79,25 @@ function setTheme(theme) {
 }
 ```
 
+**Two brands on one page** (a partner section, a white-label widget):
+
+```bash
+npx github:andhubanov/design-tokens-starter "#FF5A1F" --scope ember
+```
+
+This writes only `design-tokens/brand-ember.css`: the brand scale, the accent tokens and the component tokens, scoped to `[data-brand="ember"]`. Load it after `tokens.css` and wrap the section:
+
+```html
+<link rel="stylesheet" href="design-tokens/tokens.css">
+<link rel="stylesheet" href="design-tokens/brand-ember.css">
+
+<section data-brand="ember">
+  <button class="button">Uses the ember buttons, links and focus rings</button>
+</section>
+```
+
+It follows the page theme (system or `<html data-theme>`), or set `data-theme` on the wrapper itself.
+
 ## Change the brand colour
 
 Requires Node 18+. No dependencies.

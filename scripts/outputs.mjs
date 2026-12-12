@@ -105,3 +105,42 @@ ${block(dark).replace(/^/gm, '  ')}
 
   return files;
 }
+
+// One extra brand for part of a page. Only the tokens that change with the brand are
+// declared, scoped to [data-brand="<name>"]; load it after the main tokens.css.
+// Dark values follow the page theme (data-theme on <html> or the system setting) or a
+// data-theme set on the brand wrapper itself.
+export function renderScoped({ primitive, light, dark, component }, name, note) {
+  const block = (entries, indent = '  ') =>
+    entries.map(([p, t]) => `${indent}${cssName(p)}: ${cssValue(t.value, t.type)};`).join('\n');
+  const usesBrand = (t) => typeof t.value === 'string' && t.value.startsWith('{color.brand.');
+  const brand = [...primitive].filter(([p]) => p.startsWith('color.brand.'));
+  const lightBrand = [...light].filter(([, t]) => usesBrand(t));
+  const darkBrand = [...dark].filter(([, t]) => usesBrand(t));
+  const sel = `[data-brand="${name}"]`;
+  return `/* ${note} */
+
+${sel} {
+${block(brand)}
+
+${block(lightBrand)}
+
+${block([...component])}
+}
+
+:where([data-theme="dark"]) ${sel},
+${sel}[data-theme="dark"] {
+${block(darkBrand)}
+}
+
+@media (prefers-color-scheme: dark) {
+  :where(:root:not([data-theme="light"])) ${sel} {
+${block(darkBrand, '    ')}
+  }
+}
+
+${sel}[data-theme="light"] {
+${block(lightBrand)}
+}
+`;
+}

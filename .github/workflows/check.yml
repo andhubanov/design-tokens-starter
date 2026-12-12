@@ -26,4 +26,9 @@ jobs:
           grep -q -- "--color-brand-400: #FF5A1F" "$RUNNER_TEMP/tokens/tokens.css"
           node -e "require(process.argv[1])" "$RUNNER_TEMP/tokens/tailwind.preset.cjs"
           if node bin/cli.mjs "#FF5A1F" --out "$RUNNER_TEMP/tokens" 2>/dev/null; then echo "overwrite guard failed"; exit 1; fi
+          node bin/cli.mjs "#FF5A1F" --scope ember --out "$RUNNER_TEMP/tokens"
+          grep -q '^\[data-brand="ember"\] {' "$RUNNER_TEMP/tokens/brand-ember.css"
+          grep -q -- "--color-brand-400: #FF5A1F" "$RUNNER_TEMP/tokens/brand-ember.css"
+          grep -q -- "--button-primary-bg:" "$RUNNER_TEMP/tokens/brand-ember.css"
+          if node bin/cli.mjs --scope "Bad Name" 2>/dev/null; then echo "scope name check failed"; exit 1; fi
           git diff --exit-code -- tokens/ build/
