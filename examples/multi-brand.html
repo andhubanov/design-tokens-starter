@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>design-tokens-starter: two brands on one page</title>
+<link rel="stylesheet" href="../build/tokens.css">
+<!-- Generated with: npx github:andhubanov/design-tokens-starter "#FF5A1F" --scope ember --out examples -->
+<link rel="stylesheet" href="brand-ember.css">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { font-family: var(--font-family-sans); background: var(--color-neutral-100); }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; }
+  .cell {
+    background: var(--color-bg-default); color: var(--color-text-primary);
+    padding: var(--space-10); display: flex; flex-direction: column; gap: var(--space-5);
+  }
+  .label { font-family: var(--font-family-mono); font-size: var(--font-size-xs); letter-spacing: var(--font-letter-spacing-wide); text-transform: uppercase; color: var(--color-text-muted); }
+  h2 { font-size: var(--font-size-2xl); font-weight: var(--font-weight-semibold); letter-spacing: var(--font-letter-spacing-tight); }
+  p { color: var(--color-text-secondary); line-height: var(--font-line-height-normal); }
+  a { color: var(--color-text-accent); }
+  .row { display: flex; gap: var(--space-3); align-items: center; flex-wrap: wrap; }
+  .btn {
+    height: var(--button-height-md); padding: 0 var(--button-padding-x); border-radius: var(--button-radius); border: 0;
+    font: inherit; font-size: var(--font-size-sm); font-weight: var(--button-font-weight); cursor: pointer;
+    background: var(--button-primary-bg); color: var(--button-primary-text);
+  }
+  .btn:hover { background: var(--button-primary-bg-hover); }
+  .btn:focus-visible { outline: 2px solid var(--color-border-focus); outline-offset: 2px; }
+  .badge { background: var(--color-accent-subtle); color: var(--color-text-accent); border-radius: var(--badge-radius); padding: var(--space-1) var(--badge-padding-x); font-size: var(--badge-font-size); font-weight: var(--badge-font-weight); }
+  .swatches { display: grid; grid-template-columns: repeat(11, 1fr); gap: var(--space-1); }
+  .swatches div { aspect-ratio: 1; border-radius: var(--radius-sm); }
+  @media (max-width: 800px) { .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<!-- Rows: light and dark theme. Columns: default brand and the "ember" brand. -->
+<div class="grid">
+  <section class="cell" data-theme="light"></section>
+  <section class="cell" data-theme="light" data-brand="ember"></section>
+  <section class="cell" data-theme="dark"></section>
+  <section class="cell" data-theme="dark" data-brand="ember"></section>
+</div>
+<template id="content">
+  <span class="label"></span>
+  <h2>Same components, second brand.</h2>
+  <p>Only the wrapper changes: <code>data-brand="ember"</code>. Buttons, links, badges and focus rings follow. <a href="#">Read the docs</a></p>
+  <div class="row"><button class="btn">Start free trial</button><span class="badge">New</span></div>
+  <div class="swatches"></div>
+</template>
+<script>
+  const tpl = document.getElementById('content');
+  const steps = [50, 100, 200, 300, 400, 500, 600, 700, 800, 900, 950];
+  document.querySelectorAll('.cell').forEach((el) => {
+    el.appendChild(tpl.content.cloneNode(true));
+    el.querySelector('.label').textContent = `${el.dataset.brand || 'default'} brand · ${el.dataset.theme}`;
+    el.querySelector('.swatches').innerHTML = steps.map((s) => `<div style="background:var(--color-brand-${s})"></div>`).join('');
+  });
+</script>
+</body>
+</html>

@@ -32,3 +32,7 @@ jobs:
           grep -q -- "--button-primary-bg:" "$RUNNER_TEMP/tokens/brand-ember.css"
           if node bin/cli.mjs --scope "Bad Name" 2>/dev/null; then echo "scope name check failed"; exit 1; fi
           git diff --exit-code -- tokens/ build/
+      - name: Multi-brand example matches CLI output
+        run: |
+          node bin/cli.mjs "#FF5A1F" --scope ember --out "$RUNNER_TEMP/mb"
+          diff -u examples/brand-ember.css "$RUNNER_TEMP/mb/brand-ember.css"

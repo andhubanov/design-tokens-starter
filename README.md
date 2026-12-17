@@ -96,7 +96,7 @@ This writes only `design-tokens/brand-ember.css`: the brand scale, the accent to
 </section>
 ```
 
-It follows the page theme (system or `<html data-theme>`), or set `data-theme` on the wrapper itself.
+It follows the page theme (system or `<html data-theme>`), or set `data-theme` on the wrapper itself. See it live in [examples/multi-brand.html](examples/multi-brand.html): default and ember brands, light and dark.
 
 ## Change the brand colour
 
