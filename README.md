@@ -16,7 +16,7 @@ Generate tokens for your brand colour straight into your project. Node 18+, no i
 npx github:andhubanov/design-tokens-starter "#FF5A1F"
 ```
 
-This writes `design-tokens/` with `tokens.css`, `tailwind.preset.cjs`, `tokens.json` and `tokens.md`, and checks contrast for your colour in both themes. Options: `--out <dir>` to pick the folder, `--force` to overwrite, `--help` for the rest.
+This writes `design-tokens/` with `tokens.css`, `tailwind.preset.cjs`, `tokens.json` and `tokens.md`, and checks contrast for your colour in both themes. Options: `--out <dir>` to pick the folder, `--dry-run` to preview without writing, `--force` to overwrite, `--help` for the rest.
 
 ## What's inside
 

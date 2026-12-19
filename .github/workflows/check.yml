@@ -36,3 +36,7 @@ jobs:
         run: |
           node bin/cli.mjs "#FF5A1F" --scope ember --out "$RUNNER_TEMP/mb"
           diff -u examples/brand-ember.css "$RUNNER_TEMP/mb/brand-ember.css"
+      - name: CLI dry run writes nothing
+        run: |
+          node bin/cli.mjs "#FF5A1F" --dry-run --out "$RUNNER_TEMP/dry" | grep -q "dry run: nothing written"
+          test ! -e "$RUNNER_TEMP/dry"

@@ -28,6 +28,7 @@ Options
                    Write only brand-<name>.css: this brand's tokens scoped to
                    [data-brand="<name>"], for a second brand on the same page
   -f, --force      Overwrite files that already exist
+  -n, --dry-run    Show what would be written, change nothing
   -h, --help       Show this help
   -v, --version    Show the version
 
@@ -45,6 +46,7 @@ function parseArgs(argv) {
     if (a === '-h' || a === '--help') opts.help = true;
     else if (a === '-v' || a === '--version') opts.version = true;
     else if (a === '-f' || a === '--force') opts.force = true;
+    else if (a === '-n' || a === '--dry-run') opts.dryRun = true;
     else if (a === '-o' || a === '--out') {
       if (!argv[i + 1]) throw new Error(`${a} needs a folder name`);
       opts.out = argv[++i];
@@ -97,6 +99,19 @@ function main() {
   const outDir = resolvePath(process.cwd(), opts.out);
   const shown = relative(process.cwd(), outDir) || '.';
   const existing = Object.keys(files).filter((f) => existsSync(resolvePath(outDir, f)));
+  const fails = checkContrast(maps).filter((r) => !r.ok);
+
+  if (opts.dryRun) {
+    console.log(`\ndry run: nothing written\n\nbrand ${hex} (anchored at ${anchor})`);
+    console.log(`\nwould write ${shown}/`);
+    for (const [name, content] of Object.entries(files)) {
+      const note = existing.includes(name) ? (opts.force ? '  overwrite' : '  exists, needs --force') : '';
+      console.log(`  ${name.padEnd(22)} ${(Buffer.byteLength(content) / 1024).toFixed(1).padStart(5)} KB${note}`);
+    }
+    console.log(fails.length ? `\ncontrast: ${fails.length} pair(s) below WCAG AA` : '\ncontrast: all key pairs pass WCAG AA in light and dark');
+    return existing.length && !opts.force ? 1 : 0;
+  }
+
   if (existing.length && !opts.force) {
     console.error(`error: ${shown}/ already has ${existing.join(', ')}.\nUse --force to overwrite, or --out to pick another folder.`);
     return 1;
@@ -109,7 +124,6 @@ function main() {
   console.log(`\nwrote ${shown}/`);
   for (const name of Object.keys(files)) console.log(`  ${name}`);
 
-  const fails = checkContrast(maps).filter((r) => !r.ok);
   if (fails.length) {
     console.log(`\nwarning: ${fails.length} colour pair(s) below WCAG AA with this brand colour:`);
     for (const r of fails)
