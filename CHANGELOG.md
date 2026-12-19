@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- **CLI**: `--only css,tailwind,json,md` writes just the chosen files; next-step hints follow what was written
 - **CLI**: `--dry-run` shows the files, sizes and contrast result without writing anything
 - `examples/multi-brand.html`: two brands side by side in both themes, using `examples/brand-ember.css` from `--scope`; CI checks the example matches CLI output
 - **CLI**: `--scope <name>` writes `brand-<name>.css` with one brand's tokens scoped to `[data-brand="<name>"]`, for two brands on one page in light and dark
