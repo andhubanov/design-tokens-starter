@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- **CLI**: `--prefix <name>` writes `--<name>-color-…` style variables, to avoid clashes with existing CSS or frameworks
 - **CLI**: `--only css,tailwind,json,md` writes just the chosen files; next-step hints follow what was written
 - **CLI**: `--dry-run` shows the files, sizes and contrast result without writing anything
 - `examples/multi-brand.html`: two brands side by side in both themes, using `examples/brand-ember.css` from `--scope`; CI checks the example matches CLI output

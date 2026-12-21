@@ -46,3 +46,9 @@ jobs:
           test -s "$RUNNER_TEMP/only/tokens.css" && test -s "$RUNNER_TEMP/only/tokens.md"
           test ! -e "$RUNNER_TEMP/only/tokens.json" && test ! -e "$RUNNER_TEMP/only/tailwind.preset.cjs"
           if node bin/cli.mjs --only pdf --out "$RUNNER_TEMP/bad" 2>/dev/null; then echo "--only accepted an unknown name"; exit 1; fi
+      - name: CLI --prefix leaves no unprefixed variables
+        run: |
+          node bin/cli.mjs --prefix ds --out "$RUNNER_TEMP/px"
+          grep -q -- "--ds-color-bg-default" "$RUNNER_TEMP/px/tokens.css"
+          if grep -qE -- "--(color|font|space|radius|shadow|duration|button|input|card|badge|tooltip|toast|modal)-" "$RUNNER_TEMP/px/tokens.css" "$RUNNER_TEMP/px/tailwind.preset.cjs"; then echo "unprefixed variable found"; exit 1; fi
+          node -e "require(process.argv[1])" "$RUNNER_TEMP/px/tailwind.preset.cjs"

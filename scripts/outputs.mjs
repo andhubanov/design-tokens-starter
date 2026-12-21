@@ -144,3 +144,14 @@ ${block(lightBrand)}
 }
 `;
 }
+
+// Prefix every token variable, e.g. --color-bg-default -> --ds-color-bg-default.
+// Token groups are taken from the maps, so new groups are covered automatically.
+export function prefixVariables(files, maps, prefix) {
+  const groups = new Set();
+  for (const map of Object.values(maps)) for (const path of map.keys()) groups.add(path.split('.')[0]);
+  const re = new RegExp(`--(${[...groups].map((g) => g.replace(/[A-Z]/g, (c) => '-' + c.toLowerCase())).join('|')})-`, 'g');
+  const out = {};
+  for (const [name, content] of Object.entries(files)) out[name] = name.endsWith('.json') ? content : content.replace(re, `--${prefix}-$1-`);
+  return out;
+}
