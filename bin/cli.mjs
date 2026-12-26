@@ -31,6 +31,8 @@ Options
                    [data-brand="<name>"], for a second brand on the same page
   -f, --force      Overwrite files that already exist
   -n, --dry-run    Show what would be written, change nothing
+  -c, --check      Only check contrast for this brand colour; exit 1 if
+                   any pair fails WCAG AA (for CI). Writes nothing
       --prefix <name>
                    Prefix every variable, e.g. --prefix ds gives
                    --ds-color-bg-default; avoids clashes with other CSS
@@ -54,6 +56,7 @@ function parseArgs(argv) {
     else if (a === '-v' || a === '--version') opts.version = true;
     else if (a === '-f' || a === '--force') opts.force = true;
     else if (a === '-n' || a === '--dry-run') opts.dryRun = true;
+    else if (a === '-c' || a === '--check') opts.check = true;
     else if (a === '-o' || a === '--out') {
       if (!argv[i + 1]) throw new Error(`${a} needs a folder name`);
       opts.out = argv[++i];
@@ -98,6 +101,19 @@ function main() {
   const { hex, anchor, group } = brandScale(opts.brand);
   raw.primitive.color.brand = group;
   const maps = load(raw);
+
+  if (opts.check) {
+    const rows = checkContrast(maps);
+    console.log(`\ncontrast for ${hex} (anchored at ${anchor}), WCAG AA\n`);
+    let theme;
+    for (const r of rows) {
+      if (r.theme !== theme) console.log(`${(theme = r.theme)}`);
+      console.log(`  ${r.ok ? 'pass' : 'FAIL'}  ${r.ratio.toFixed(2).padStart(5)} / ${r.min}  ${r.fg.replace('color.', '')} on ${r.bg.replace('color.', '')}`);
+    }
+    const failed = rows.filter((r) => !r.ok).length;
+    console.log(failed ? `\n${failed} pair(s) below WCAG AA` : '\nall pairs pass');
+    return failed ? 1 : 0;
+  }
 
   const regenerate = `npx design-tokens-starter "${hex}"`;
   let files = opts.scope

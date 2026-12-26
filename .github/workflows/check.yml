@@ -52,3 +52,7 @@ jobs:
           grep -q -- "--ds-color-bg-default" "$RUNNER_TEMP/px/tokens.css"
           if grep -qE -- "--(color|font|space|radius|shadow|duration|button|input|card|badge|tooltip|toast|modal)-" "$RUNNER_TEMP/px/tokens.css" "$RUNNER_TEMP/px/tailwind.preset.cjs"; then echo "unprefixed variable found"; exit 1; fi
           node -e "require(process.argv[1])" "$RUNNER_TEMP/px/tailwind.preset.cjs"
+      - name: CLI --check passes for the default and example brands
+        run: |
+          node bin/cli.mjs --check
+          node bin/cli.mjs "#FF5A1F" --check
