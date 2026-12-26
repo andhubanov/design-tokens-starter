@@ -100,7 +100,12 @@ module.exports = {
           "subtle": "var(--color-danger-subtle)",
           "text": "var(--color-danger-text)"
         },
-        "overlay": "var(--color-overlay)"
+        "overlay": "var(--color-overlay)",
+        "disabled": {
+          "bg": "var(--color-disabled-bg)",
+          "text": "var(--color-disabled-text)",
+          "border": "var(--color-disabled-border)"
+        }
       },
       "fontFamily": {
         "sans": "var(--font-family-sans)",

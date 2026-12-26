@@ -115,7 +115,7 @@ Open `examples/demo.html` to see the result in both themes.
 | Group | Examples |
 | --- | --- |
 | colour, primitive | `--color-brand-600`, `--color-neutral-200` |
-| colour, semantic | `--color-bg-default`, `--color-text-secondary`, `--color-accent-hover`, `--color-danger-subtle`, `--color-overlay` |
+| colour, semantic | `--color-bg-default`, `--color-text-secondary`, `--color-accent-hover`, `--color-danger-subtle`, `--color-overlay`, `--color-disabled-*` |
 | type | `--font-family-sans` (SF Pro Text on Apple devices, Inter elsewhere), `--font-size-md`, `--font-weight-semibold` |
 | space | `--space-1` … `--space-20` (4px steps) |
 | radius | `--radius-sm` … `--radius-full` |

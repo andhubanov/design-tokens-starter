@@ -45,6 +45,11 @@
       "subtle": { "$value": "{color.red.950}" },
       "text": { "$value": "{color.red.400}" }
     },
-    "overlay": { "$value": "{color.alpha.black-64}" }
+    "overlay": { "$value": "{color.alpha.black-64}" },
+    "disabled": {
+      "bg": { "$value": "{color.neutral.900}" },
+      "text": { "$value": "{color.neutral.600}" },
+      "border": { "$value": "{color.neutral.800}" }
+    }
   }
 }

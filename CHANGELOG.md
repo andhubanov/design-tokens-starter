@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- disabled state: `color.disabled.{bg,text,border}`, `button.disabled.*`, `input.disabled*`; demo shows a disabled button
 - focus ring tokens: `--focus-ring-width`, `--focus-ring-offset`, `--focus-ring-color`; demos use them
 - **CLI**: `--prefix <name>` writes `--<name>-color-…` style variables, to avoid clashes with existing CSS or frameworks
 - **CLI**: `--only css,tailwind,json,md` writes just the chosen files; next-step hints follow what was written

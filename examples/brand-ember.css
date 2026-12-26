@@ -32,6 +32,8 @@
   --button-secondary-bg: var(--color-bg-muted);
   --button-secondary-bg-hover: var(--color-border-default);
   --button-secondary-text: var(--color-text-primary);
+  --button-disabled-bg: var(--color-disabled-bg);
+  --button-disabled-text: var(--color-disabled-text);
   --input-radius: var(--radius-md);
   --input-height: 40px;
   --input-padding-x: var(--space-3);
@@ -40,6 +42,9 @@
   --input-border-focus: var(--color-border-focus);
   --input-text: var(--color-text-primary);
   --input-placeholder: var(--color-text-muted);
+  --input-disabled-bg: var(--color-disabled-bg);
+  --input-disabled-text: var(--color-disabled-text);
+  --input-disabled-border: var(--color-disabled-border);
   --card-radius: var(--radius-lg);
   --card-padding: var(--space-6);
   --card-bg: var(--color-surface-raised);

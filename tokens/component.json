@@ -15,6 +15,11 @@
       "bg": { "$value": "{color.bg.muted}" },
       "bgHover": { "$value": "{color.border.default}" },
       "text": { "$value": "{color.text.primary}" }
+    },
+    "disabled": {
+      "$type": "color",
+      "bg": { "$value": "{color.disabled.bg}" },
+      "text": { "$value": "{color.disabled.text}" }
     }
   },
   "input": {
@@ -25,7 +30,10 @@
     "border": { "$type": "color", "$value": "{color.border.strong}" },
     "borderFocus": { "$type": "color", "$value": "{color.border.focus}" },
     "text": { "$type": "color", "$value": "{color.text.primary}" },
-    "placeholder": { "$type": "color", "$value": "{color.text.muted}" }
+    "placeholder": { "$type": "color", "$value": "{color.text.muted}" },
+    "disabledBg": { "$type": "color", "$value": "{color.disabled.bg}" },
+    "disabledText": { "$type": "color", "$value": "{color.disabled.text}" },
+    "disabledBorder": { "$type": "color", "$value": "{color.disabled.border}" }
   },
   "card": {
     "radius": { "$type": "dimension", "$value": "{radius.lg}" },

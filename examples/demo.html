@@ -27,6 +27,8 @@
   .btn-primary:hover { background: var(--button-primary-bg-hover); }
   .btn-secondary { background: var(--button-secondary-bg); color: var(--button-secondary-text); }
   .btn-secondary:hover { background: var(--button-secondary-bg-hover); }
+  .btn:disabled { background: var(--button-disabled-bg); color: var(--button-disabled-text); cursor: not-allowed; }
+  .input:disabled { background: var(--input-disabled-bg); color: var(--input-disabled-text); border-color: var(--input-disabled-border); }
   .btn:focus-visible, .input:focus-visible { outline: var(--focus-ring-width) solid var(--focus-ring-color); outline-offset: var(--focus-ring-offset); }
   .card {
     background: var(--card-bg); border: 1px solid var(--card-border); border-radius: var(--card-radius);
@@ -106,6 +108,7 @@
   <div class="row">
     <button class="btn btn-primary">Start free trial</button>
     <button class="btn btn-secondary">Book a demo</button>
+    <button class="btn btn-primary" disabled>Sold out</button>
   </div>
   <div class="card">
     <label class="field">Work email <input class="input" type="email" placeholder="you@company.com"></label>

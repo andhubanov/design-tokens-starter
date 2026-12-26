@@ -37,6 +37,9 @@ Every token with its CSS variable. Primitives are the same in both themes; seman
 | color.danger.subtle | `--color-danger-subtle` | `#FEF2F2` | `#450A0A` |
 | color.danger.text | `--color-danger-text` | `#B91C1C` | `#F87171` |
 | color.overlay | `--color-overlay` | `#0000007A` | `#000000A3` |
+| color.disabled.bg | `--color-disabled-bg` | `#F4F4F5` | `#18181B` |
+| color.disabled.text | `--color-disabled-text` | `#A1A1AA` | `#52525B` |
+| color.disabled.border | `--color-disabled-border` | `#E4E4E7` | `#27272A` |
 
 ## Components
 
@@ -54,6 +57,8 @@ Every token with its CSS variable. Primitives are the same in both themes; seman
 | button.secondary.bg | `--button-secondary-bg` | `#F4F4F5` | `#27272A` |
 | button.secondary.bgHover | `--button-secondary-bg-hover` | `#E4E4E7` | `#27272A` |
 | button.secondary.text | `--button-secondary-text` | `#18181B` | `#FAFAFA` |
+| button.disabled.bg | `--button-disabled-bg` | `#F4F4F5` | `#18181B` |
+| button.disabled.text | `--button-disabled-text` | `#A1A1AA` | `#52525B` |
 | input.radius | `--input-radius` | `10px` | `10px` |
 | input.height | `--input-height` | `40px` | `40px` |
 | input.paddingX | `--input-padding-x` | `12px` | `12px` |
@@ -62,6 +67,9 @@ Every token with its CSS variable. Primitives are the same in both themes; seman
 | input.borderFocus | `--input-border-focus` | `#1A43FF` | `#749DFF` |
 | input.text | `--input-text` | `#18181B` | `#FAFAFA` |
 | input.placeholder | `--input-placeholder` | `#71717A` | `#A1A1AA` |
+| input.disabledBg | `--input-disabled-bg` | `#F4F4F5` | `#18181B` |
+| input.disabledText | `--input-disabled-text` | `#A1A1AA` | `#52525B` |
+| input.disabledBorder | `--input-disabled-border` | `#E4E4E7` | `#27272A` |
 | card.radius | `--card-radius` | `14px` | `14px` |
 | card.padding | `--card-padding` | `24px` | `24px` |
 | card.bg | `--card-bg` | `#FFFFFF` | `#27272A` |
