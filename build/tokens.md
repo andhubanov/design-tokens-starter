@@ -93,6 +93,9 @@ Every token with its CSS variable. Primitives are the same in both themes; seman
 | modal.bg | `--modal-bg` | `#FFFFFF` | `#18181B` |
 | modal.border | `--modal-border` | `#E4E4E7` | `#27272A` |
 | modal.overlay | `--modal-overlay` | `#0000007A` | `#000000A3` |
+| focus.ringWidth | `--focus-ring-width` | `2px` | `2px` |
+| focus.ringOffset | `--focus-ring-offset` | `2px` | `2px` |
+| focus.ringColor | `--focus-ring-color` | `#1A43FF` | `#749DFF` |
 
 ## Primitive colours
 

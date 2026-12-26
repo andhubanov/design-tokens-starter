@@ -71,6 +71,9 @@
   --modal-bg: var(--color-surface-default);
   --modal-border: var(--color-border-default);
   --modal-overlay: var(--color-overlay);
+  --focus-ring-width: 2px;
+  --focus-ring-offset: 2px;
+  --focus-ring-color: var(--color-border-focus);
 }
 
 :where([data-theme="dark"]) [data-brand="ember"],

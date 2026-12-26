@@ -26,7 +26,7 @@
     background: var(--button-primary-bg); color: var(--button-primary-text);
   }
   .btn:hover { background: var(--button-primary-bg-hover); }
-  .btn:focus-visible { outline: 2px solid var(--color-border-focus); outline-offset: 2px; }
+  .btn:focus-visible { outline: var(--focus-ring-width) solid var(--focus-ring-color); outline-offset: var(--focus-ring-offset); }
   .badge { background: var(--color-accent-subtle); color: var(--color-text-accent); border-radius: var(--badge-radius); padding: var(--space-1) var(--badge-padding-x); font-size: var(--badge-font-size); font-weight: var(--badge-font-weight); }
   .swatches { display: grid; grid-template-columns: repeat(11, 1fr); gap: var(--space-1); }
   .swatches div { aspect-ratio: 1; border-radius: var(--radius-sm); }

@@ -55,7 +55,7 @@ Work file by file through the components. Use semantic tokens in components, nev
 | brand buttons and links | `--color-accent-default`, `--color-text-accent` |
 | text on brand buttons | `--color-text-on-accent` |
 | dividers, input borders | `--color-border-default`, `--color-border-strong` |
-| focus rings | `--color-border-focus` |
+| focus rings | `outline: var(--focus-ring-width) solid var(--focus-ring-color); outline-offset: var(--focus-ring-offset)` |
 | modal backdrop, scrims | `--color-overlay` |
 | success, warning, error | `--color-success-*`, `--color-warning-*`, `--color-danger-*` |
 | margins, paddings, gaps | `--space-*` (4px steps) |

@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- focus ring tokens: `--focus-ring-width`, `--focus-ring-offset`, `--focus-ring-color`; demos use them
 - **CLI**: `--prefix <name>` writes `--<name>-color-…` style variables, to avoid clashes with existing CSS or frameworks
 - **CLI**: `--only css,tailwind,json,md` writes just the chosen files; next-step hints follow what was written
 - **CLI**: `--dry-run` shows the files, sizes and contrast result without writing anything

@@ -67,5 +67,10 @@
     "bg": { "$type": "color", "$value": "{color.surface.default}" },
     "border": { "$type": "color", "$value": "{color.border.default}" },
     "overlay": { "$type": "color", "$value": "{color.overlay}" }
+  },
+  "focus": {
+    "ringWidth": { "$type": "dimension", "$value": "2px" },
+    "ringOffset": { "$type": "dimension", "$value": "2px" },
+    "ringColor": { "$type": "color", "$value": "{color.border.focus}" }
   }
 }

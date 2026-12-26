@@ -120,7 +120,7 @@ Open `examples/demo.html` to see the result in both themes.
 | space | `--space-1` … `--space-20` (4px steps) |
 | radius | `--radius-sm` … `--radius-full` |
 | shadow, motion | `--shadow-md`, `--duration-fast` |
-| components | `--button-*`, `--input-*`, `--card-*`, `--badge-*`, `--tooltip-*`, `--toast-*`, `--modal-*` |
+| components | `--button-*`, `--input-*`, `--card-*`, `--badge-*`, `--tooltip-*`, `--toast-*`, `--modal-*`, `--focus-ring-*` |
 
 Full list with light and dark values: [build/tokens.md](build/tokens.md).
 
