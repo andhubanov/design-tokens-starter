@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- [CONTRIBUTING.md](CONTRIBUTING.md): where things live, how to add a token, CLI rules, checks before a pull request
 - **CLI**: `--check` prints the contrast table for a brand colour and exits 1 if any pair fails WCAG AA; writes nothing
 - disabled state: `color.disabled.{bg,text,border}`, `button.disabled.*`, `input.disabled*`; demo shows a disabled button
 - focus ring tokens: `--focus-ring-width`, `--focus-ring-offset`, `--focus-ring-color`; demos use them

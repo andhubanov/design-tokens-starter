@@ -138,6 +138,10 @@ cp -r skills/apply-tokens ~/.claude/skills/
 
 Then ask: "apply design tokens to this project".
 
+## Contributing
+
+How to add a token, change the CLI and run the checks: [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## License
 
 MIT
