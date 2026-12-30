@@ -110,6 +110,26 @@ npm run check                # structure lint + contrast check, fails on any pro
 
 Open `examples/demo.html` to see the result in both themes.
 
+## Check your brand in CI
+
+Keep your brand colour accessible as the design changes. This step fails the build if any key text and background pair drops below WCAG AA in either theme:
+
+```yaml
+# .github/workflows/brand.yml
+name: brand
+on: [push, pull_request]
+jobs:
+  contrast:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npx --yes github:andhubanov/design-tokens-starter "#FF5A1F" --check
+```
+
+Swap in your own hex. The command writes nothing; it only prints the contrast table and sets the exit code.
+
 ## Tokens
 
 | Group | Examples |

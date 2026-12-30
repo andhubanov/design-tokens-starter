@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- README: GitHub Actions step to check a brand colour's contrast on every push
 ## v1.1.0 · 2026-12-27
 
 The CLI release: generate tokens for any brand colour straight into your project.
